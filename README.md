@@ -6,9 +6,9 @@
 
 One home recipe line: a named dish and the single trick that makes it taste like home.
 
-> Dad's fried rice: use yesterday's cold rice so it fries up crisp and separate — my brother says he's not hungry until he smells the garlic.
+> Dad's fried rice: use yesterday's rice, cold from the fridge, so every grain sizzles apart in smoking oil — my brother swears he's not hungry until he smells the garlic.
 
-**Verified character count:** 139 characters (gate: UTF-8, 1–200 characters, single line).
+**Verified character count:** 169 characters (gate: UTF-8, 1–200 characters, single line).
 
 ## The trick
 
@@ -30,6 +30,6 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ## Why this line
 
 - **Dish + trick up front:** Dad's fried rice, and the cold-rice trick in the same breath.
-- **Sensory:** crisp, separate grains and the smell of garlic hitting the pan.
-- **The smile grows out of the cooking:** a brother who is "not hungry" until the garlic smell reaches him — a scene from a real family kitchen, not a bolted-on joke.
+- **Sensory:** every grain sizzling apart in smoking oil, and the smell of garlic reaching the next room.
+- **The smile grows out of the cooking:** a brother who swears he's "not hungry" until he smells the garlic — a scene from a real family kitchen, not a bolted-on joke.
 - **Sounds like a person at their own table:** one natural utterance, no slogan, no list.

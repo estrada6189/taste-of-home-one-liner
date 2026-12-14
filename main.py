@@ -11,8 +11,9 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "Dad's fried rice: use yesterday's cold rice so it fries up crisp "
-    "and separate — my brother says he's not hungry until he smells the garlic."
+    "Dad's fried rice: use yesterday's rice, cold from the fridge, so every "
+    "grain sizzles apart in smoking oil — my brother swears he's not hungry "
+    "until he smells the garlic."
 )
 
 
